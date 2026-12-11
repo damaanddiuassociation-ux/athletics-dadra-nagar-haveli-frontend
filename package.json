@@ -1,0 +1,1 @@
+{"description":"Static frontend for the Athletics Association of Dadra and Nagar Haveli and Daman and Diu (Cloudflare Pages)","devDependencies":{"wrangler":"^3.0.0"},"name":"athletics-dadra-nagar-haveli-frontend","private":true,"scripts":{"deploy":"npx wrangler pages deploy . --project-name dadraathletics","dev":"npx wrangler pages dev . --port 8788"},"version":"1.0.0"}

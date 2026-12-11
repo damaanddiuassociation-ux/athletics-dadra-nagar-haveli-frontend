@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Athletics Association of Dadra and Nagar Haveli and Daman and Diu</title>
+<meta name="description" content="Athletics Association of Dadra and Nagar Haveli and Daman and Diu — affiliated to Athletics Federation of India. Championships, results, athletes, news and district associations.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="assets/logo.jpg">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <button class="logo-btn" id="logoBtn" aria-label="Go to home page">
+      <img src="assets/logo.jpg" alt="Association logo" class="logo-img">
+    </button>
+    <div class="header-titles">
+      <h1 id="siteTitle">ATHLETICS ASSOCIATION OF DADRA AND NAGAR HAVELI AND DAMAN AND DIU</h1>
+      <p class="affiliation" id="affiliationLine">Affiliated to Athletics Federation of India</p>
+    </div>
+    <button class="logo-btn" id="iaLogoBtn" aria-label="Go to home page">
+      <img src="assets/indian-athletics.jpg" alt="Indian Athletics logo" class="logo-img ia-logo">
+    </button>
+    <div class="header-actions">
+      <button id="langToggle" class="lang-btn" type="button">हिंदी</button>
+      <a id="adminLink" class="admin-btn" href="#" target="_blank" rel="noopener">Admin</a>
+    </div>
+  </div>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰ Menu</button>
+  <nav class="main-nav" id="mainNav" aria-label="Main navigation"></nav>
+</header>
+
+<main id="page" class="page" aria-live="polite"></main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <button class="logo-btn footer-logo-btn" id="footerLogoBtn" aria-label="Go to home page">
+        <img src="assets/logo.jpg" alt="Association logo" class="logo-img">
+      </button>
+      <button class="logo-btn footer-logo-btn" id="footerIaLogoBtn" aria-label="Go to home page">
+        <img src="assets/indian-athletics.jpg" alt="Indian Athletics logo" class="logo-img ia-logo">
+      </button>
+      <p id="footerName">Athletics Association of Dadra and Nagar Haveli and Daman and Diu</p>
+      <p class="affiliation" id="footerAffiliation">Affiliated to Athletics Federation of India</p>
+    </div>
+    <div class="footer-col">
+      <h3 data-en="Quick Links" data-hi="त्वरित लिंक">Quick Links</h3>
+      <ul class="footer-links" id="footerLinks"></ul>
+    </div>
+    <div class="footer-col">
+      <h3 data-en="Get In Touch" data-hi="संपर्क करें">Get In Touch</h3>
+      <p id="footerContact"></p>
+    </div>
+  </div>
+  <div class="footer-bottom">© <span id="year"></span> Athletics Association of Dadra and Nagar Haveli and Daman and Diu</div>
+</footer>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

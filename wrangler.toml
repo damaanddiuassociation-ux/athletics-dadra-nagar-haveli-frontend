@@ -1,0 +1,16 @@
+# ATHLETICS ASSOCIATION OF DADRA AND NAGAR HAVELI AND DAMAN AND DIU
+# Frontend — Cloudflare Pages (static, free tier)
+# SHORT project name on Cloudflare Pages: dadraathletics
+# Planned live link: https://dadraathletics.pages.dev
+# (GitHub repo name stays long: athletics-dadra-nagar-haveli-frontend —
+# only the Cloudflare project name / live link is short.)
+#
+# This is a static site: it loads content from the backend API when one is
+# configured, and falls back to the built-in content in app.js when it is not.
+# It saves nothing by itself. The contact form posts to the backend
+# (POST /api/messages); without a backend it shows a message asking the
+# visitor to use the phone/email shown on the Contact page.
+
+name = "athletics-dadra-nagar-haveli-frontend"
+compatibility_date = "2025-07-18"
+pages_build_output_dir = "."
