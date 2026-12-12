@@ -27,7 +27,149 @@ const FALLBACK = {
     phone: 'To be updated from the Admin Panel',
     email: 'To be updated from the Admin Panel',
     officeHours: '10:00 AM to 5:00 PM (update from Admin Panel)',
-    facebookUrl: '', instagramUrl: '', twitterUrl: '', youtubeUrl: ''
+    facebookUrl: '', instagramUrl: '', twitterUrl: '', youtubeUrl: '',
+    navHomeEn: "Home",
+    navHomeHi: "होम",
+    navAboutEn: "About",
+    navAboutHi: "जानकारी",
+    navAboutUsEn: "About Us",
+    navAboutUsHi: "हमारे बारे में",
+    navAboutAssocEn: "About the Association",
+    navAboutAssocHi: "संघ के बारे में",
+    navAssociationEn: "Association",
+    navAssociationHi: "संघ",
+    navDistrictsEn: "Affiliated District Association",
+    navDistrictsHi: "संबद्ध जिला संघ",
+    navCommitteeEn: "Committee",
+    navCommitteeHi: "समिति",
+    navPresidentEn: "President's Message",
+    navPresidentHi: "अध्यक्ष का संदेश",
+    navElectionsEn: "Elections",
+    navElectionsHi: "चुनाव",
+    navDocumentsEn: "Documents",
+    navDocumentsHi: "दस्तावेज़",
+    navCircularsEn: "Circulars",
+    navCircularsHi: "परिपत्र",
+    navActivitiesEn: "Activities",
+    navActivitiesHi: "गतिविधियाँ",
+    navEventsEn: "Events",
+    navEventsHi: "कार्यक्रम",
+    navEventsUpcomingEn: "Upcoming Events",
+    navEventsUpcomingHi: "आगामी कार्यक्रम",
+    navEventsStateEn: "State Events",
+    navEventsStateHi: "प्रदेश कार्यक्रम",
+    navEventsNationalEn: "National Events",
+    navEventsNationalHi: "राष्ट्रीय कार्यक्रम",
+    navResultsEn: "Results",
+    navResultsHi: "परिणाम",
+    navAthletesEn: "Athletes",
+    navAthletesHi: "खिलाड़ी",
+    navGalleryEn: "Gallery",
+    navGalleryHi: "गैलरी",
+    navGalleryEventEn: "Event Gallery",
+    navGalleryEventHi: "कार्यक्रम गैलरी",
+    navGalleryMediaEn: "Media Gallery",
+    navGalleryMediaHi: "मीडिया गैलरी",
+    navNewsEn: "News",
+    navNewsHi: "समाचार",
+    navContactEn: "Contact",
+    navContactHi: "संपर्क",
+    headingWhoWeAreEn: "Who We Are",
+    headingWhoWeAreHi: "हम कौन हैं",
+    headingWhatWeDoEn: "What We Do",
+    headingWhatWeDoHi: "हम क्या करते हैं",
+    headingLatestNewsEn: "Latest News",
+    headingLatestNewsHi: "ताज़ा समाचार",
+    headingSocialMediaEn: "Social Media",
+    headingSocialMediaHi: "सोशल मीडिया",
+    headingGetInTouchEn: "Get In Touch",
+    headingGetInTouchHi: "संपर्क करें",
+    headingAboutUsEn: "About Us",
+    headingAboutUsHi: "हमारे बारे में",
+    headingOurCommitteeEn: "Our Committee",
+    headingOurCommitteeHi: "हमारी समिति",
+    headingAssociationEn: "Association",
+    headingAssociationHi: "संघ",
+    headingDistrictsEn: "Affiliated District Associations",
+    headingDistrictsHi: "संबद्ध जिला संघ",
+    headingCommitteeEn: "Committee",
+    headingCommitteeHi: "समिति",
+    headingPresidentEn: "President's Message",
+    headingPresidentHi: "अध्यक्ष का संदेश",
+    headingElectionsEn: "Elections",
+    headingElectionsHi: "चुनाव",
+    headingDocumentsEn: "Documents",
+    headingDocumentsHi: "दस्तावेज़",
+    headingCircularsEn: "Circulars",
+    headingCircularsHi: "परिपत्र",
+    headingActivitiesEn: "Activities",
+    headingActivitiesHi: "गतिविधियाँ",
+    headingEventsEn: "Events",
+    headingEventsHi: "कार्यक्रम",
+    headingResultsEn: "Results",
+    headingResultsHi: "परिणाम",
+    headingAthletesEn: "Athletes",
+    headingAthletesHi: "खिलाड़ी",
+    headingGalleryEn: "Gallery",
+    headingGalleryHi: "गैलरी",
+    headingNewsEn: "News",
+    headingNewsHi: "समाचार",
+    headingContactEn: "Contact Us",
+    headingContactHi: "संपर्क करें",
+    btnReadMoreEn: "Read More",
+    btnReadMoreHi: "और पढ़ें",
+    btnSubmitEn: "Submit",
+    btnSubmitHi: "भेजें",
+    btnDownloadPdfEn: "Download PDF",
+    btnDownloadPdfHi: "PDF डाउनलोड करें",
+    labelYourNameEn: "Your Name",
+    labelYourNameHi: "आपका नाम",
+    labelPhoneEn: "Phone",
+    labelPhoneHi: "फ़ोन",
+    labelEmailEn: "Email",
+    labelEmailHi: "ईमेल",
+    labelYourMessageEn: "Your Message",
+    labelYourMessageHi: "आपका संदेश",
+    labelAddressEn: "Address",
+    labelAddressHi: "पता",
+    labelTimingEn: "Timing",
+    labelTimingHi: "समय",
+    menuLabelEn: "Menu",
+    menuLabelHi: "मेनू",
+    footerQuickLinksEn: "Quick Links",
+    footerQuickLinksHi: "त्वरित लिंक",
+    emptyCommitteeEn: "Committee members will be added from the Admin Panel.",
+    emptyCommitteeHi: "समिति के सदस्य एडमिन पैनल से जोड़े जाएंगे।",
+    emptyNewsEn: "News will be published here. Check back soon.",
+    emptyNewsHi: "समाचार यहाँ प्रकाशित किए जाएंगे। जल्द ही देखें।",
+    emptySocialEn: "Social media links will be added from the Admin Panel.",
+    emptySocialHi: "सोशल मीडिया लिंक एडमिन पैनल से जोड़े जाएंगे।",
+    emptyCommitteeNoteEn: "Office bearers of the Association. Photos and details can be updated from the Admin Panel.",
+    emptyCommitteeNoteHi: "संघ के पदाधिकारी। फोटो और विवरण एडमिन पैनल से अपडेट किए जा सकते हैं।",
+    emptyDocumentsEn: "No documents published yet. Documents (PDFs) can be uploaded from the Admin Panel.",
+    emptyDocumentsHi: "अभी कोई दस्तावेज़ प्रकाशित नहीं हुआ है। दस्तावेज़ (PDF) एडमिन पैनल से अपलोड किए जा सकते हैं।",
+    emptyCircularsEn: "No circulars published yet. Circulars (PDFs) can be uploaded from the Admin Panel.",
+    emptyCircularsHi: "अभी कोई परिपत्र प्रकाशित नहीं हुआ है। परिपत्र (PDF) एडमिन पैनल से अपलोड किए जा सकते हैं।",
+    emptyEventsEn: "No events in this category yet. Events can be added from the Admin Panel.",
+    emptyEventsHi: "इस श्रेणी में अभी कोई कार्यक्रम नहीं है। कार्यक्रम एडमिन पैनल से जोड़े जा सकते हैं।",
+    emptyResultsEn: "No results published yet. Results can be added from the Admin Panel.",
+    emptyResultsHi: "अभी कोई परिणाम प्रकाशित नहीं हुआ है। परिणाम एडमिन पैनल से जोड़े जा सकते हैं।",
+    emptyAthletesEn: "No athletes listed yet. Athletes can be added from the Admin Panel with a photo, name and details.",
+    emptyAthletesHi: "अभी कोई खिलाड़ी सूचीबद्ध नहीं है। खिलाड़ी एडमिन पैनल से फोटो, नाम और विवरण के साथ जोड़े जा सकते हैं।",
+    emptyGalleryEn: "No photos in this gallery yet. Photos can be uploaded from the Admin Panel.",
+    emptyGalleryHi: "इस गैलरी में अभी कोई फोटो नहीं है। फोटो एडमिन पैनल से अपलोड की जा सकती हैं।",
+    formOfflineEn: "Thank you! The online form needs the backend to be connected. Please contact the Association on the phone/email shown here.",
+    formOfflineHi: "धन्यवाद! ऑनलाइन फॉर्म के लिए बैकएंड जुड़ा होना चाहिए। कृपया यहाँ दिए गए फ़ोन/ईमेल पर संपर्क करें।",
+    formSuccessEn: "Thank you! Your message has been sent to the Association.",
+    formSuccessHi: "धन्यवाद! आपका संदेश संघ को भेज दिया गया है।",
+    formErrorEn: "Could not send. Please try again.",
+    formErrorHi: "भेजा नहीं जा सका। कृपया फिर प्रयास करें।",
+    formSendFailEn: "Could not send. Please try again later.",
+    formSendFailHi: "भेजा नहीं जा सका। कृपया बाद में फिर प्रयास करें।",
+    adminPanelNeededEn: "Admin Panel needs the backend URL. Set window.AA_API_BASE in config.js after deploying the backend, then open the backend /admin link.",
+    adminPanelNeededHi: "एडमिन पैनल के लिए बैकएंड URL चाहिए। बैकएंड deploy करने के बाद config.js में window.AA_API_BASE सेट करें, फिर बैकएंड का /admin लिंक खोलें।",
+    presidentTag: "PRESIDENT",
+    siteDescription: "Athletics Association of Dadra and Nagar Haveli and Daman and Diu — affiliated to Athletics Federation of India. Championships, results, athletes, news and district associations."
   },
   slides: [
     { id: 1, captionEn: 'Young athletes in action on the track', captionHi: 'ट्रैक पर एक्शन में युवा खिलाड़ी', cls: 'hero-1', image: 'assets/hero-1.jpg' },
@@ -114,7 +256,149 @@ async function loadLive() {
         presidentMessageEn: 'president_message_en', presidentMessageHi: 'president_message_hi',
         presidentName: 'president_name', address: 'address', phone: 'phone', email: 'email',
         officeHours: 'office_hours', facebookUrl: 'facebook_url', instagramUrl: 'instagram_url',
-        twitterUrl: 'twitter_url', youtubeUrl: 'youtube_url'
+        twitterUrl: 'twitter_url', youtubeUrl: 'youtube_url',
+        navHomeEn: 'nav_home_en',
+        navHomeHi: 'nav_home_hi',
+        navAboutEn: 'nav_about_en',
+        navAboutHi: 'nav_about_hi',
+        navAboutUsEn: 'nav_about_us_en',
+        navAboutUsHi: 'nav_about_us_hi',
+        navAboutAssocEn: 'nav_about_assoc_en',
+        navAboutAssocHi: 'nav_about_assoc_hi',
+        navAssociationEn: 'nav_association_en',
+        navAssociationHi: 'nav_association_hi',
+        navDistrictsEn: 'nav_districts_en',
+        navDistrictsHi: 'nav_districts_hi',
+        navCommitteeEn: 'nav_committee_en',
+        navCommitteeHi: 'nav_committee_hi',
+        navPresidentEn: 'nav_president_en',
+        navPresidentHi: 'nav_president_hi',
+        navElectionsEn: 'nav_elections_en',
+        navElectionsHi: 'nav_elections_hi',
+        navDocumentsEn: 'nav_documents_en',
+        navDocumentsHi: 'nav_documents_hi',
+        navCircularsEn: 'nav_circulars_en',
+        navCircularsHi: 'nav_circulars_hi',
+        navActivitiesEn: 'nav_activities_en',
+        navActivitiesHi: 'nav_activities_hi',
+        navEventsEn: 'nav_events_en',
+        navEventsHi: 'nav_events_hi',
+        navEventsUpcomingEn: 'nav_events_upcoming_en',
+        navEventsUpcomingHi: 'nav_events_upcoming_hi',
+        navEventsStateEn: 'nav_events_state_en',
+        navEventsStateHi: 'nav_events_state_hi',
+        navEventsNationalEn: 'nav_events_national_en',
+        navEventsNationalHi: 'nav_events_national_hi',
+        navResultsEn: 'nav_results_en',
+        navResultsHi: 'nav_results_hi',
+        navAthletesEn: 'nav_athletes_en',
+        navAthletesHi: 'nav_athletes_hi',
+        navGalleryEn: 'nav_gallery_en',
+        navGalleryHi: 'nav_gallery_hi',
+        navGalleryEventEn: 'nav_gallery_event_en',
+        navGalleryEventHi: 'nav_gallery_event_hi',
+        navGalleryMediaEn: 'nav_gallery_media_en',
+        navGalleryMediaHi: 'nav_gallery_media_hi',
+        navNewsEn: 'nav_news_en',
+        navNewsHi: 'nav_news_hi',
+        navContactEn: 'nav_contact_en',
+        navContactHi: 'nav_contact_hi',
+        headingWhoWeAreEn: 'heading_who_we_are_en',
+        headingWhoWeAreHi: 'heading_who_we_are_hi',
+        headingWhatWeDoEn: 'heading_what_we_do_en',
+        headingWhatWeDoHi: 'heading_what_we_do_hi',
+        headingLatestNewsEn: 'heading_latest_news_en',
+        headingLatestNewsHi: 'heading_latest_news_hi',
+        headingSocialMediaEn: 'heading_social_media_en',
+        headingSocialMediaHi: 'heading_social_media_hi',
+        headingGetInTouchEn: 'heading_get_in_touch_en',
+        headingGetInTouchHi: 'heading_get_in_touch_hi',
+        headingAboutUsEn: 'heading_about_us_en',
+        headingAboutUsHi: 'heading_about_us_hi',
+        headingOurCommitteeEn: 'heading_our_committee_en',
+        headingOurCommitteeHi: 'heading_our_committee_hi',
+        headingAssociationEn: 'heading_association_en',
+        headingAssociationHi: 'heading_association_hi',
+        headingDistrictsEn: 'heading_districts_en',
+        headingDistrictsHi: 'heading_districts_hi',
+        headingCommitteeEn: 'heading_committee_en',
+        headingCommitteeHi: 'heading_committee_hi',
+        headingPresidentEn: 'heading_president_en',
+        headingPresidentHi: 'heading_president_hi',
+        headingElectionsEn: 'heading_elections_en',
+        headingElectionsHi: 'heading_elections_hi',
+        headingDocumentsEn: 'heading_documents_en',
+        headingDocumentsHi: 'heading_documents_hi',
+        headingCircularsEn: 'heading_circulars_en',
+        headingCircularsHi: 'heading_circulars_hi',
+        headingActivitiesEn: 'heading_activities_en',
+        headingActivitiesHi: 'heading_activities_hi',
+        headingEventsEn: 'heading_events_en',
+        headingEventsHi: 'heading_events_hi',
+        headingResultsEn: 'heading_results_en',
+        headingResultsHi: 'heading_results_hi',
+        headingAthletesEn: 'heading_athletes_en',
+        headingAthletesHi: 'heading_athletes_hi',
+        headingGalleryEn: 'heading_gallery_en',
+        headingGalleryHi: 'heading_gallery_hi',
+        headingNewsEn: 'heading_news_en',
+        headingNewsHi: 'heading_news_hi',
+        headingContactEn: 'heading_contact_en',
+        headingContactHi: 'heading_contact_hi',
+        btnReadMoreEn: 'btn_read_more_en',
+        btnReadMoreHi: 'btn_read_more_hi',
+        btnSubmitEn: 'btn_submit_en',
+        btnSubmitHi: 'btn_submit_hi',
+        btnDownloadPdfEn: 'btn_download_pdf_en',
+        btnDownloadPdfHi: 'btn_download_pdf_hi',
+        labelYourNameEn: 'label_your_name_en',
+        labelYourNameHi: 'label_your_name_hi',
+        labelPhoneEn: 'label_phone_en',
+        labelPhoneHi: 'label_phone_hi',
+        labelEmailEn: 'label_email_en',
+        labelEmailHi: 'label_email_hi',
+        labelYourMessageEn: 'label_your_message_en',
+        labelYourMessageHi: 'label_your_message_hi',
+        labelAddressEn: 'label_address_en',
+        labelAddressHi: 'label_address_hi',
+        labelTimingEn: 'label_timing_en',
+        labelTimingHi: 'label_timing_hi',
+        menuLabelEn: 'menu_label_en',
+        menuLabelHi: 'menu_label_hi',
+        footerQuickLinksEn: 'footer_quick_links_en',
+        footerQuickLinksHi: 'footer_quick_links_hi',
+        emptyCommitteeEn: 'empty_committee_en',
+        emptyCommitteeHi: 'empty_committee_hi',
+        emptyNewsEn: 'empty_news_en',
+        emptyNewsHi: 'empty_news_hi',
+        emptySocialEn: 'empty_social_en',
+        emptySocialHi: 'empty_social_hi',
+        emptyCommitteeNoteEn: 'empty_committee_note_en',
+        emptyCommitteeNoteHi: 'empty_committee_note_hi',
+        emptyDocumentsEn: 'empty_documents_en',
+        emptyDocumentsHi: 'empty_documents_hi',
+        emptyCircularsEn: 'empty_circulars_en',
+        emptyCircularsHi: 'empty_circulars_hi',
+        emptyEventsEn: 'empty_events_en',
+        emptyEventsHi: 'empty_events_hi',
+        emptyResultsEn: 'empty_results_en',
+        emptyResultsHi: 'empty_results_hi',
+        emptyAthletesEn: 'empty_athletes_en',
+        emptyAthletesHi: 'empty_athletes_hi',
+        emptyGalleryEn: 'empty_gallery_en',
+        emptyGalleryHi: 'empty_gallery_hi',
+        formOfflineEn: 'form_offline_en',
+        formOfflineHi: 'form_offline_hi',
+        formSuccessEn: 'form_success_en',
+        formSuccessHi: 'form_success_hi',
+        formErrorEn: 'form_error_en',
+        formErrorHi: 'form_error_hi',
+        formSendFailEn: 'form_send_fail_en',
+        formSendFailHi: 'form_send_fail_hi',
+        adminPanelNeededEn: 'admin_panel_needed_en',
+        adminPanelNeededHi: 'admin_panel_needed_hi',
+        presidentTag: 'president_tag',
+        siteDescription: 'site_description'
       };
       for (const [k, key] of Object.entries(map)) if (s[key] !== undefined && s[key] !== '') DATA.settings[k] = s[key];
       if (Array.isArray(d.slides) && d.slides.length) DATA.slides = d.slides;
@@ -131,7 +415,8 @@ async function loadLive() {
 
 /* ---------------------------------------------------------------- components */
 function committeeCards(list) {
-  if (!list || !list.length) return '<p class="empty">' + t('Committee members will be added from the Admin Panel.', 'समिति के सदस्य एडमिन पैनल से जोड़े जाएंगे।') + '</p>';
+  const s = DATA.settings;
+  if (!list || !list.length) return '<p class="empty">' + t(s.emptyCommitteeEn, s.emptyCommitteeHi) + '</p>';
   return '<div class="photo-cards">' + list.map((m) => {
     const photo = m.photo_url || m.imageUrl
       ? '<img src="' + esc(m.photo_url || m.imageUrl) + '" alt="' + esc(m.name) + '">'
@@ -144,7 +429,8 @@ function committeeCards(list) {
 }
 
 function newsCards(list) {
-  if (!list || !list.length) return '<p class="empty">' + t('News will be published here. Check back soon.', 'समाचार यहाँ प्रकाशित किए जाएंगे। जल्द ही देखें।') + '</p>';
+  const s = DATA.settings;
+  if (!list || !list.length) return '<p class="empty">' + t(s.emptyNewsEn, s.emptyNewsHi) + '</p>';
   return '<div class="cards">' + list.map((n) => '<div class="card">' +
     (n.date ? '<div class="date">' + esc(n.date) + '</div>' : '') +
     '<h3>' + esc(lang === 'hi' && n.title_hi ? n.title_hi : n.title) + '</h3>' +
@@ -152,12 +438,13 @@ function newsCards(list) {
 }
 
 function contactForm() {
+  const s = DATA.settings;
   return '<form id="contactForm">' +
-    '<label>' + t('Your Name', 'आपका नाम') + '</label><input name="name" required>' +
-    '<label>' + t('Phone', 'फ़ोन') + '</label><input name="phone" required>' +
-    '<label>' + t('Email', 'ईमेल') + '</label><input name="email" type="email">' +
-    '<label>' + t('Your Message', 'आपका संदेश') + '</label><textarea name="message" rows="4" required></textarea>' +
-    '<button class="btn" type="submit">' + t('Submit', 'भेजें') + '</button>' +
+    '<label>' + t(s.labelYourNameEn, s.labelYourNameHi) + '</label><input name="name" required>' +
+    '<label>' + t(s.labelPhoneEn, s.labelPhoneHi) + '</label><input name="phone" required>' +
+    '<label>' + t(s.labelEmailEn, s.labelEmailHi) + '</label><input name="email" type="email">' +
+    '<label>' + t(s.labelYourMessageEn, s.labelYourMessageHi) + '</label><textarea name="message" rows="4" required></textarea>' +
+    '<button class="btn" type="submit">' + t(s.btnSubmitEn, s.btnSubmitHi) + '</button>' +
     '<p class="form-note" id="formNote" hidden></p></form>';
 }
 
@@ -177,100 +464,108 @@ function pageHome() {
   return '<section class="hero">' + slides +
     '<div class="hero-dots">' + DATA.slides.map((_, i) =>
       '<button type="button" data-hero="' + i + '" class="' + (i === heroIdx ? 'on' : '') + '" aria-label="Slide ' + (i + 1) + '"></button>').join('') + '</div></section>' +
-    '<section class="section"><h2>' + t('Who We Are', 'हम कौन हैं') + '</h2>' +
+    '<section class="section"><h2>' + t(s.headingWhoWeAreEn, s.headingWhoWeAreHi) + '</h2>' +
     '<p class="lead">' + esc(t(s.aboutEn, s.aboutHi)) + '</p>' +
-    '<button class="btn blue" type="button" data-go="about">' + t('Read More', 'और पढ़ें') + '</button></section>' +
-    '<section class="section"><h2>' + t('What We Do', 'हम क्या करते हैं') + '</h2>' +
+    '<button class="btn blue" type="button" data-go="about">' + t(s.btnReadMoreEn, s.btnReadMoreHi) + '</button></section>' +
+    '<section class="section"><h2>' + t(s.headingWhatWeDoEn, s.headingWhatWeDoHi) + '</h2>' +
     '<p>' + esc(t(s.activitiesEn, s.activitiesHi)) + '</p></section>' +
-    '<section class="section news-strip"><h2>' + t('Latest News', 'ताज़ा समाचार') + '</h2>' +
+    '<section class="section news-strip"><h2>' + t(s.headingLatestNewsEn, s.headingLatestNewsHi) + '</h2>' +
     newsCards(DATA.news) + '</section>' +
-    '<section class="section"><h2>' + t('Social Media', 'सोशल मीडिया') + '</h2>' +
+    '<section class="section"><h2>' + t(s.headingSocialMediaEn, s.headingSocialMediaHi) + '</h2>' +
     '<div class="social-row">' +
     (s.facebookUrl ? '<a href="' + esc(s.facebookUrl) + '" target="_blank" rel="noopener">Facebook</a>' : '') +
     (s.instagramUrl ? '<a href="' + esc(s.instagramUrl) + '" target="_blank" rel="noopener">Instagram</a>' : '') +
     (s.twitterUrl ? '<a href="' + esc(s.twitterUrl) + '" target="_blank" rel="noopener">Twitter / X</a>' : '') +
     (s.youtubeUrl ? '<a href="' + esc(s.youtubeUrl) + '" target="_blank" rel="noopener">YouTube</a>' : '') +
     (!s.facebookUrl && !s.instagramUrl && !s.twitterUrl && !s.youtubeUrl
-      ? '<p>' + t('Social media links will be added from the Admin Panel.', 'सोशल मीडिया लिंक एडमिन पैनल से जोड़े जाएंगे।') + '</p>' : '') +
+      ? '<p>' + t(s.emptySocialEn, s.emptySocialHi) + '</p>' : '') +
     '</div></section>' +
-    '<section class="section"><h2>' + t('Get In Touch', 'संपर्क करें') + '</h2>' +
+    '<section class="section"><h2>' + t(s.headingGetInTouchEn, s.headingGetInTouchHi) + '</h2>' +
     '<div class="contact-grid"><div>' +
-    '<p><strong>' + t('Address', 'पता') + ':</strong> ' + esc(s.address) + '</p>' +
-    '<p><strong>' + t('Phone', 'फ़ोन') + ':</strong> ' + esc(s.phone) + '</p>' +
-    '<p><strong>' + t('Email', 'ईमेल') + ':</strong> ' + esc(s.email) + '</p>' +
-    '<p><strong>' + t('Timing', 'समय') + ':</strong> ' + esc(s.officeHours) + '</p></div>' +
+    '<p><strong>' + t(s.labelAddressEn, s.labelAddressHi) + ':</strong> ' + esc(s.address) + '</p>' +
+    '<p><strong>' + t(s.labelPhoneEn, s.labelPhoneHi) + ':</strong> ' + esc(s.phone) + '</p>' +
+    '<p><strong>' + t(s.labelEmailEn, s.labelEmailHi) + ':</strong> ' + esc(s.email) + '</p>' +
+    '<p><strong>' + t(s.labelTimingEn, s.labelTimingHi) + ':</strong> ' + esc(s.officeHours) + '</p></div>' +
     '<div>' + contactForm() + '</div></div></section>';
 }
 
 function pageAbout() {
   const s = DATA.settings;
-  return '<h2>' + t('About Us', 'हमारे बारे में') + '</h2><p class="lead">' + esc(t(s.aboutEn, s.aboutHi)) + '</p>' +
-    '<div class="section"><h3>' + t('Our Committee', 'हमारी समिति') + '</h3>' + committeeCards(DATA.committee) + '</div>';
+  return '<h2>' + t(s.headingAboutUsEn, s.headingAboutUsHi) + '</h2><p class="lead">' + esc(t(s.aboutEn, s.aboutHi)) + '</p>' +
+    '<div class="section"><h3>' + t(s.headingOurCommitteeEn, s.headingOurCommitteeHi) + '</h3>' + committeeCards(DATA.committee) + '</div>';
 }
 function pageAboutUs() {
   const s = DATA.settings;
-  return '<h2>' + t('About Us', 'हमारे बारे में') + '</h2><p class="lead">' + esc(t(s.aboutUsEn, s.aboutUsHi)) + '</p>' +
-    '<div class="section"><h3>' + t('Our Committee', 'हमारी समिति') + '</h3>' + committeeCards(DATA.committee) + '</div>';
+  return '<h2>' + t(s.headingAboutUsEn, s.headingAboutUsHi) + '</h2><p class="lead">' + esc(t(s.aboutUsEn, s.aboutUsHi)) + '</p>' +
+    '<div class="section"><h3>' + t(s.headingOurCommitteeEn, s.headingOurCommitteeHi) + '</h3>' + committeeCards(DATA.committee) + '</div>';
 }
 function pageAssociation() {
   const s = DATA.settings;
-  return '<h2>' + t('Association', 'संघ') + '</h2><p class="lead">' + esc(t(s.associationEn, s.associationHi)) + '</p>';
+  return '<h2>' + t(s.headingAssociationEn, s.headingAssociationHi) + '</h2><p class="lead">' + esc(t(s.associationEn, s.associationHi)) + '</p>';
 }
 function pageDistricts() {
-  return '<h2>' + t('Affiliated District Associations', 'संबद्ध जिला संघ') + '</h2>' +
+  const s = DATA.settings;
+  return '<h2>' + t(s.headingDistrictsEn, s.headingDistrictsHi) + '</h2>' +
     '<div class="cards">' + DATA.districts.map((d) => '<div class="card"><h3>' + esc(d.name) + '</h3><p>' + esc(d.detail || '') + '</p></div>').join('') + '</div>';
 }
 function pageCommittee() {
-  return '<h2>' + t('Committee', 'समिति') + '</h2>' +
-    '<p>' + t('Office bearers of the Association. Photos and details can be updated from the Admin Panel.', 'संघ के पदाधिकारी। फोटो और विवरण एडमिन पैनल से अपडेट किए जा सकते हैं।') + '</p>' +
+  const s = DATA.settings;
+  return '<h2>' + t(s.headingCommitteeEn, s.headingCommitteeHi) + '</h2>' +
+    '<p>' + t(s.emptyCommitteeNoteEn, s.emptyCommitteeNoteHi) + '</p>' +
     committeeCards(DATA.committee);
 }
 function pagePresident() {
   const s = DATA.settings;
-  return '<h2>' + t("President's Message", 'अध्यक्ष का संदेश') + '</h2>' +
-    '<div class="cards"><div class="card"><h3>' + esc(s.presidentName) + '</h3><div class="tag">PRESIDENT</div></div></div>' +
+  return '<h2>' + t(s.headingPresidentEn, s.headingPresidentHi) + '</h2>' +
+    '<div class="cards"><div class="card"><h3>' + esc(s.presidentName) + '</h3><div class="tag">' + esc(s.presidentTag) + '</div></div></div>' +
     '<p class="lead" style="margin-top:16px">' + esc(t(s.presidentMessageEn, s.presidentMessageHi)) + '</p>';
 }
 function pageElections() {
-  return '<h2>' + t('Elections', 'चुनाव') + '</h2>' +
+  const s = DATA.settings;
+  return '<h2>' + t(s.headingElectionsEn, s.headingElectionsHi) + '</h2>' +
     '<div class="cards">' + DATA.elections.map((e) => '<div class="card"><h3>' + esc(lang === 'hi' ? (e.titleHi || e.titleEn) : e.titleEn) + '</h3><p>' + esc(lang === 'hi' ? (e.bodyHi || e.bodyEn) : e.bodyEn) + '</p></div>').join('') + '</div>';
 }
 function docList(list, emptyMsg) {
   if (!list || !list.length) return '<p class="empty">' + emptyMsg + '</p>';
   return '<div class="cards">' + list.map((d) => '<div class="card"><h3>' + esc(d.title) + '</h3>' +
     (d.date ? '<div class="date">' + esc(d.date) + '</div>' : '') +
-    (d.file_url ? '<p><a href="' + esc(d.file_url) + '" target="_blank" rel="noopener">' + t('Download PDF', 'PDF डाउनलोड करें') + '</a></p>' : '') +
+    (d.file_url ? '<p><a href="' + esc(d.file_url) + '" target="_blank" rel="noopener">' + t(s.btnDownloadPdfEn, s.btnDownloadPdfHi) + '</a></p>' : '') +
     (d.body ? '<p>' + esc(d.body) + '</p>' : '') + '</div>').join('') + '</div>';
 }
 function pageDocuments() {
-  return '<h2>' + t('Documents', 'दस्तावेज़') + '</h2>' + docList(DATA.documents, t('No documents published yet. Documents (PDFs) can be uploaded from the Admin Panel.', 'अभी कोई दस्तावेज़ प्रकाशित नहीं हुआ है। दस्तावेज़ (PDF) एडमिन पैनल से अपलोड किए जा सकते हैं।'));
+  const s = DATA.settings;
+  return '<h2>' + t(s.headingDocumentsEn, s.headingDocumentsHi) + '</h2>' + docList(DATA.documents, t(s.emptyDocumentsEn, s.emptyDocumentsHi));
 }
 function pageCirculars() {
-  return '<h2>' + t('Circulars', 'परिपत्र') + '</h2>' + docList(DATA.circulars, t('No circulars published yet. Circulars (PDFs) can be uploaded from the Admin Panel.', 'अभी कोई परिपत्र प्रकाशित नहीं हुआ है। परिपत्र (PDF) एडमिन पैनल से अपलोड किए जा सकते हैं।'));
+  const s = DATA.settings;
+  return '<h2>' + t(s.headingCircularsEn, s.headingCircularsHi) + '</h2>' + docList(DATA.circulars, t(s.emptyCircularsEn, s.emptyCircularsHi));
 }
 function pageActivities() {
   const s = DATA.settings;
-  return '<h2>' + t('Activities', 'गतिविधियाँ') + '</h2><p class="lead">' + esc(t(s.activitiesEn, s.activitiesHi)) + '</p>';
+  return '<h2>' + t(s.headingActivitiesEn, s.headingActivitiesHi) + '</h2><p class="lead">' + esc(t(s.activitiesEn, s.activitiesHi)) + '</p>';
 }
 function pageEvents() {
-  const tabs = [['upcoming', t('Upcoming Events', 'आगामी कार्यक्रम')], ['state', t('State Events', 'प्रदेश कार्यक्रम')], ['national', t('National Events', 'राष्ट्रीय कार्यक्रम')]];
+  const s = DATA.settings;
+  const tabs = [['upcoming', t(s.navEventsUpcomingEn, s.navEventsUpcomingHi)], ['state', t(s.navEventsStateEn, s.navEventsStateHi)], ['national', t(s.navEventsNationalEn, s.navEventsNationalHi)]];
   const list = DATA.events.filter((e) => (e.category || 'upcoming') === eventTab);
-  return '<h2>' + t('Events', 'कार्यक्रम') + '</h2>' +
+  return '<h2>' + t(s.headingEventsEn, s.headingEventsHi) + '</h2>' +
     '<div class="tabs">' + tabs.map(([k, label]) => '<button type="button" data-tab="' + k + '" class="' + (eventTab === k ? 'on' : '') + '">' + label + '</button>').join('') + '</div>' +
     (list.length ? '<div class="cards">' + list.map((e) => '<div class="card">' +
       (e.event_date ? '<div class="date">' + esc(e.event_date) + '</div>' : '') +
       '<h3>' + esc(e.title) + '</h3><p>' + esc(e.description || '') + '</p></div>').join('') + '</div>'
-      : '<p class="empty">' + t('No events in this category yet. Events can be added from the Admin Panel.', 'इस श्रेणी में अभी कोई कार्यक्रम नहीं है। कार्यक्रम एडमिन पैनल से जोड़े जा सकते हैं।') + '</p>');
+      : '<p class="empty">' + t(s.emptyEventsEn, s.emptyEventsHi) + '</p>');
 }
 function pageResults() {
-  if (!DATA.results.length) return '<h2>' + t('Results', 'परिणाम') + '</h2><p class="empty">' + t('No results published yet. Results can be added from the Admin Panel.', 'अभी कोई परिणाम प्रकाशित नहीं हुआ है। परिणाम एडमिन पैनल से जोड़े जा सकते हैं।') + '</p>';
-  return '<h2>' + t('Results', 'परिणाम') + '</h2><div class="cards">' + DATA.results.map((r) => '<div class="card">' +
+  const s = DATA.settings;
+  if (!DATA.results.length) return '<h2>' + t(s.headingResultsEn, s.headingResultsHi) + '</h2><p class="empty">' + t(s.emptyResultsEn, s.emptyResultsHi) + '</p>';
+  return '<h2>' + t(s.headingResultsEn, s.headingResultsHi) + '</h2><div class="cards">' + DATA.results.map((r) => '<div class="card">' +
     (r.event_date ? '<div class="date">' + esc(r.event_date) + '</div>' : '') +
     '<h3>' + esc(r.title) + '</h3><p>' + esc(r.description || '') + '</p></div>').join('') + '</div>';
 }
 function pageAthletes() {
-  if (!DATA.athletes.length) return '<h2>' + t('Athletes', 'खिलाड़ी') + '</h2><p class="empty">' + t('No athletes listed yet. Athletes can be added from the Admin Panel with a photo, name and details.', 'अभी कोई खिलाड़ी सूचीबद्ध नहीं है। खिलाड़ी एडमिन पैनल से फोटो, नाम और विवरण के साथ जोड़े जा सकते हैं।') + '</p>';
-  return '<h2>' + t('Athletes', 'खिलाड़ी') + '</h2><div class="photo-cards">' + DATA.athletes.map((a) => {
+  const s = DATA.settings;
+  if (!DATA.athletes.length) return '<h2>' + t(s.headingAthletesEn, s.headingAthletesHi) + '</h2><p class="empty">' + t(s.emptyAthletesEn, s.emptyAthletesHi) + '</p>';
+  return '<h2>' + t(s.headingAthletesEn, s.headingAthletesHi) + '</h2><div class="photo-cards">' + DATA.athletes.map((a) => {
     const photo = a.photo_url ? '<img src="' + esc(a.photo_url) + '" alt="' + esc(a.name) + '">' : esc(initials(a.name));
     return '<div class="photo-card"><div class="photo">' + photo + '</div><div class="body"><div class="name">' + esc(a.name) + '</div>' +
       (a.event ? '<div class="role">' + esc(a.event) + '</div>' : '') +
@@ -278,26 +573,28 @@ function pageAthletes() {
   }).join('') + '</div>';
 }
 function pageGallery() {
-  const tabs = [['event', t('Event Gallery', 'कार्यक्रम गैलरी')], ['media', t('Media Gallery', 'मीडिया गैलरी')]];
+  const s = DATA.settings;
+  const tabs = [['event', t(s.navGalleryEventEn, s.navGalleryEventHi)], ['media', t(s.navGalleryMediaEn, s.navGalleryMediaHi)]];
   const list = DATA.gallery.filter((g) => (g.kind || 'event') === galleryTab);
-  return '<h2>' + t('Gallery', 'गैलरी') + '</h2>' +
+  return '<h2>' + t(s.headingGalleryEn, s.headingGalleryHi) + '</h2>' +
     '<div class="tabs">' + tabs.map(([k, label]) => '<button type="button" data-gtab="' + k + '" class="' + (galleryTab === k ? 'on' : '') + '">' + label + '</button>').join('') + '</div>' +
     (list.length ? '<div class="photo-cards">' + list.map((g) => '<div class="photo-card"><div class="photo">' +
       (g.image_url ? '<img src="' + esc(g.image_url) + '" alt="' + esc(g.caption || '') + '">' : '📷') +
       '</div><div class="body"><div class="name">' + esc(g.caption || '') + '</div></div></div>').join('') + '</div>'
-      : '<p class="empty">' + t('No photos in this gallery yet. Photos can be uploaded from the Admin Panel.', 'इस गैलरी में अभी कोई फोटो नहीं है। फोटो एडमिन पैनल से अपलोड की जा सकती हैं।') + '</p>');
+      : '<p class="empty">' + t(s.emptyGalleryEn, s.emptyGalleryHi) + '</p>');
 }
 function pageNews() {
-  return '<h2>' + t('News', 'समाचार') + '</h2>' + newsCards(DATA.news);
+  const s = DATA.settings;
+  return '<h2>' + t(s.headingNewsEn, s.headingNewsHi) + '</h2>' + newsCards(DATA.news);
 }
 function pageContact() {
   const s = DATA.settings;
-  return '<h2>' + t('Contact Us', 'संपर्क करें') + '</h2>' +
+  return '<h2>' + t(s.headingContactEn, s.headingContactHi) + '</h2>' +
     '<div class="contact-grid"><div>' +
-    '<p><strong>' + t('Address', 'पता') + ':</strong> ' + esc(s.address) + '</p>' +
-    '<p><strong>' + t('Phone', 'फ़ोन') + ':</strong> ' + esc(s.phone) + '</p>' +
-    '<p><strong>' + t('Email', 'ईमेल') + ':</strong> ' + esc(s.email) + '</p>' +
-    '<p><strong>' + t('Timing', 'समय') + ':</strong> ' + esc(s.officeHours) + '</p></div>' +
+    '<p><strong>' + t(s.labelAddressEn, s.labelAddressHi) + ':</strong> ' + esc(s.address) + '</p>' +
+    '<p><strong>' + t(s.labelPhoneEn, s.labelPhoneHi) + ':</strong> ' + esc(s.phone) + '</p>' +
+    '<p><strong>' + t(s.labelEmailEn, s.labelEmailHi) + ':</strong> ' + esc(s.email) + '</p>' +
+    '<p><strong>' + t(s.labelTimingEn, s.labelTimingHi) + ':</strong> ' + esc(s.officeHours) + '</p></div>' +
     '<div>' + contactForm() + '</div></div>';
 }
 
@@ -311,46 +608,46 @@ const PAGES = {
 
 /* --------------------------------------------------------------------- nav */
 const NAV = [
-  { id: 'home', en: 'Home', hi: 'होम' },
-  { id: 'about', en: 'About', hi: 'जानकारी', children: [
-    { id: 'aboutus', en: 'About Us', hi: 'हमारे बारे में' },
-    { id: 'about', en: 'About the Association', hi: 'संघ के बारे में' }
+  { id: 'home', kEn: 'navHomeEn', kHi: 'navHomeHi' },
+  { id: 'about', kEn: 'navAboutEn', kHi: 'navAboutHi', children: [
+    { id: 'aboutus', kEn: 'navAboutUsEn', kHi: 'navAboutUsHi' },
+    { id: 'about', kEn: 'navAboutAssocEn', kHi: 'navAboutAssocHi' },
   ]},
-  { id: 'association', en: 'Association', hi: 'संघ', children: [
-    { id: 'association', en: 'Association', hi: 'संघ' },
-    { id: 'districts', en: 'Affiliated District Association', hi: 'संबद्ध जिला संघ' },
-    { id: 'committee', en: 'Committee', hi: 'समिति' },
-    { id: 'president', en: "President's Message", hi: 'अध्यक्ष का संदेश' }
+  { id: 'association', kEn: 'navAssociationEn', kHi: 'navAssociationHi', children: [
+    { id: 'association', kEn: 'navAssociationEn', kHi: 'navAssociationHi' },
+    { id: 'districts', kEn: 'navDistrictsEn', kHi: 'navDistrictsHi' },
+    { id: 'committee', kEn: 'navCommitteeEn', kHi: 'navCommitteeHi' },
+    { id: 'president', kEn: 'navPresidentEn', kHi: 'navPresidentHi' },
   ]},
-  { id: 'committee', en: 'Committee', hi: 'समिति' },
-  { id: 'elections', en: 'Elections', hi: 'चुनाव' },
-  { id: 'documents', en: 'Documents', hi: 'दस्तावेज़' },
-  { id: 'circulars', en: 'Circulars', hi: 'परिपत्र' },
-  { id: 'activities', en: 'Activities', hi: 'गतिविधियाँ' },
-  { id: 'events', en: 'Events', hi: 'कार्यक्रम', children: [
-    { id: 'events', en: 'Upcoming Events', hi: 'आगामी कार्यक्रम' },
-    { id: 'events', en: 'State Events', hi: 'प्रदेश कार्यक्रम' },
-    { id: 'events', en: 'National Events', hi: 'राष्ट्रीय कार्यक्रम' }
+  { id: 'committee', kEn: 'navCommitteeEn', kHi: 'navCommitteeHi' },
+  { id: 'elections', kEn: 'navElectionsEn', kHi: 'navElectionsHi' },
+  { id: 'documents', kEn: 'navDocumentsEn', kHi: 'navDocumentsHi' },
+  { id: 'circulars', kEn: 'navCircularsEn', kHi: 'navCircularsHi' },
+  { id: 'activities', kEn: 'navActivitiesEn', kHi: 'navActivitiesHi' },
+  { id: 'events', kEn: 'navEventsEn', kHi: 'navEventsHi', children: [
+    { id: 'events', kEn: 'navEventsUpcomingEn', kHi: 'navEventsUpcomingHi' },
+    { id: 'events', kEn: 'navEventsStateEn', kHi: 'navEventsStateHi' },
+    { id: 'events', kEn: 'navEventsNationalEn', kHi: 'navEventsNationalHi' },
   ]},
-  { id: 'results', en: 'Results', hi: 'परिणाम' },
-  { id: 'athletes', en: 'Athletes', hi: 'खिलाड़ी' },
-  { id: 'gallery', en: 'Gallery', hi: 'गैलरी', children: [
-    { id: 'gallery', en: 'Event Gallery', hi: 'कार्यक्रम गैलरी' },
-    { id: 'gallery', en: 'Media Gallery', hi: 'मीडिया गैलरी' }
+  { id: 'results', kEn: 'navResultsEn', kHi: 'navResultsHi' },
+  { id: 'athletes', kEn: 'navAthletesEn', kHi: 'navAthletesHi' },
+  { id: 'gallery', kEn: 'navGalleryEn', kHi: 'navGalleryHi', children: [
+    { id: 'gallery', kEn: 'navGalleryEventEn', kHi: 'navGalleryEventHi' },
+    { id: 'gallery', kEn: 'navGalleryMediaEn', kHi: 'navGalleryMediaHi' },
   ]},
-  { id: 'news', en: 'News', hi: 'समाचार' },
-  { id: 'contact', en: 'Contact', hi: 'संपर्क' }
+  { id: 'news', kEn: 'navNewsEn', kHi: 'navNewsHi' },
+  { id: 'contact', kEn: 'navContactEn', kHi: 'navContactHi' },
 ];
 
 function renderNav() {
   const nav = $('#mainNav');
   nav.innerHTML = '<ul>' + NAV.map((n) => {
-    const label = t(n.en, n.hi);
+    const label = t(DATA.settings[n.kEn], DATA.settings[n.kHi]);
     if (!n.children) return '<li><button type="button" data-go="' + n.id + '" class="' + (page === n.id ? 'active' : '') + '">' + label + '</button></li>';
     return '<li><button type="button" data-go="' + n.id + '">' + label + ' ▾</button>' +
-      '<div class="dropdown">' + n.children.map((c) => '<button type="button" data-go="' + c.id + '">' + t(c.en, c.hi) + '</button>').join('') + '</div></li>';
+      '<div class="dropdown">' + n.children.map((c) => '<button type="button" data-go="' + c.id + '">' + t(DATA.settings[c.kEn], DATA.settings[c.kHi]) + '</button>').join('') + '</div></li>';
   }).join('') + '</ul>';
-  $('#footerLinks').innerHTML = NAV.map((n) => '<li><button type="button" data-go="' + n.id + '">' + t(n.en, n.hi) + '</button></li>').join('');
+  $('#footerLinks').innerHTML = NAV.map((n) => '<li><button type="button" data-go="' + n.id + '">' + t(DATA.settings[n.kEn], DATA.settings[n.kHi]) + '</button></li>').join('');
 }
 
 /* ------------------------------------------------------------------ render */
@@ -361,13 +658,18 @@ function render() {
   $('#affiliationLine').textContent = s.affiliationLine;
   $('#footerName').textContent = s.associationName;
   $('#footerAffiliation').textContent = s.affiliationLine;
-  $('#footerContact').innerHTML = '<strong>' + t('Address', 'पता') + ':</strong> ' + esc(s.address) + '<br>' +
-    '<strong>' + t('Phone', 'फ़ोन') + ':</strong> ' + esc(s.phone) + '<br>' +
-    '<strong>' + t('Email', 'ईमेल') + ':</strong> ' + esc(s.email) + '<br>' +
-    '<strong>' + t('Timing', 'समय') + ':</strong> ' + esc(s.officeHours);
+  $('#footerContact').innerHTML = '<strong>' + t(s.labelAddressEn, s.labelAddressHi) + ':</strong> ' + esc(s.address) + '<br>' +
+    '<strong>' + t(s.labelPhoneEn, s.labelPhoneHi) + ':</strong> ' + esc(s.phone) + '<br>' +
+    '<strong>' + t(s.labelEmailEn, s.labelEmailHi) + ':</strong> ' + esc(s.email) + '<br>' +
+    '<strong>' + t(s.labelTimingEn, s.labelTimingHi) + ':</strong> ' + esc(s.officeHours);
   $('#langToggle').textContent = lang === 'en' ? 'हिंदी' : 'English';
   document.documentElement.lang = lang === 'hi' ? 'hi' : 'en';
   document.querySelectorAll('[data-en]').forEach((el) => { el.textContent = t(el.dataset.en, el.dataset.hi); });
+  const fq = $('#footerQuickLinks'); if (fq) fq.textContent = t(s.footerQuickLinksEn, s.footerQuickLinksHi);
+  const fg = $('#footerGetInTouch'); if (fg) fg.textContent = t(s.headingGetInTouchEn, s.headingGetInTouchHi);
+  const mt = $('#menuToggle'); if (mt) mt.textContent = '☰ ' + t(s.menuLabelEn, s.menuLabelHi);
+  document.title = s.associationName;
+  const md = document.querySelector('meta[name="description"]'); if (md) md.setAttribute('content', s.siteDescription);
   const fn = PAGES[page] || pageHome;
   $('#page').innerHTML = fn();
   bindPage();
@@ -411,7 +713,7 @@ function bindPage() {
       const data = Object.fromEntries(new FormData(form).entries());
       if (!API_BASE) {
         note.hidden = false;
-        note.textContent = t('Thank you! The online form needs the backend to be connected. Please contact the Association on the phone/email shown here.', 'धन्यवाद! ऑनलाइन फॉर्म के लिए बैकएंड जुड़ा होना चाहिए। कृपया यहाँ दिए गए फ़ोन/ईमेल पर संपर्क करें।');
+        note.textContent = t(DATA.settings.formOfflineEn, DATA.settings.formOfflineHi);
         return;
       }
       try {
@@ -422,12 +724,12 @@ function bindPage() {
         const d = await res.json();
         note.hidden = false;
         note.textContent = d.ok
-          ? t('Thank you! Your message has been sent to the Association.', 'धन्यवाद! आपका संदेश संघ को भेज दिया गया है।')
-          : (d.error || t('Could not send. Please try again.', 'भेजा नहीं जा सका। कृपया फिर प्रयास करें।'));
+          ? t(DATA.settings.formSuccessEn, DATA.settings.formSuccessHi)
+          : (d.error || t(DATA.settings.formErrorEn, DATA.settings.formErrorHi));
         if (d.ok) form.reset();
       } catch (err) {
         note.hidden = false;
-        note.textContent = t('Could not send. Please try again later.', 'भेजा नहीं जा सका। कृपया बाद में फिर प्रयास करें।');
+        note.textContent = t(DATA.settings.formSendFailEn, DATA.settings.formSendFailHi);
       }
     });
   }
@@ -446,7 +748,7 @@ document.addEventListener('DOMContentLoaded', () => {
       adminLink.href = '#';
       adminLink.addEventListener('click', (e) => {
         e.preventDefault();
-        alert(t('Admin Panel needs the backend URL. Set window.AA_API_BASE in config.js after deploying the backend, then open the backend /admin link.', 'एडमिन पनल के लिए बैकएंड URL चाहिए। बैकएंड deploy करने के बाद config.js में window.AA_API_BASE सेट करें, फिर बैकएंड का /admin लिंक खोलें।'));
+        alert(t(DATA.settings.adminPanelNeededEn, DATA.settings.adminPanelNeededHi));
       });
     }
   }
