@@ -430,15 +430,19 @@ function bindPage() {
 /* -------------------------------------------------------------------- init */
 document.addEventListener('DOMContentLoaded', () => {
   $('#year').textContent = new Date().getFullYear();
+  // Admin link is intentionally hidden from the public site — Admin Panel
+  // is opened only via the backend /admin URL.
   const adminLink = $('#adminLink');
-  if (API_BASE) {
-    adminLink.href = API_BASE + '/admin';
-  } else {
-    adminLink.href = '#';
-    adminLink.addEventListener('click', (e) => {
-      e.preventDefault();
-      alert(t('Admin Panel needs the backend URL. Set window.AA_API_BASE in config.js after deploying the backend, then open the backend /admin link.', 'एडमिन पैनल के लिए बैकएंड URL चाहिए। बैकएंड deploy करने के बाद config.js में window.AA_API_BASE सेट करें, फिर बैकएंड का /admin लिंक खोलें।'));
-    });
+  if (adminLink) {
+    if (API_BASE) {
+      adminLink.href = API_BASE + '/admin';
+    } else {
+      adminLink.href = '#';
+      adminLink.addEventListener('click', (e) => {
+        e.preventDefault();
+        alert(t('Admin Panel needs the backend URL. Set window.AA_API_BASE in config.js after deploying the backend, then open the backend /admin link.', 'एडमिन पनल के लिए बैकएंड URL चाहिए। बैकएंड deploy करने के बाद config.js में window.AA_API_BASE सेट करें, फिर बैकएंड का /admin लिंक खोलें।'));
+      });
+    }
   }
   // Logo click (header + footer, both logos) always goes to Home, top.
   ['logoBtn', 'iaLogoBtn', 'footerLogoBtn', 'footerIaLogoBtn'].forEach((id) => {
