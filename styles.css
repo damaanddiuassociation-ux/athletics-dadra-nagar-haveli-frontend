@@ -48,6 +48,9 @@ a { color: var(--blue); }
 .hero-slide .hero-caption { position: relative; z-index: 1; }
 .hero-slide.active { opacity: 1; }
 @media (max-width: 700px) { .hero { height: 300px; } }
+.footer-heading-row { display: flex; align-items: center; gap: 8px; }
+.footer-heading-row h3 { margin: 0; }
+.admin-thumb { text-decoration: none; font-size: 20px; line-height: 1; cursor: pointer; }
 .hero-slide h2 { color: #fff; border: none; font-size: 28px; margin: 0; text-shadow: 0 2px 8px rgba(0,0,0,.6); }
 .hero-slide p { margin: 4px 0 0; text-shadow: 0 2px 8px rgba(0,0,0,.6); }
 .hero-1 { background: linear-gradient(120deg, #0b4f9c, #1a7fd4 55%, #f58220); }
