@@ -30,9 +30,9 @@ const FALLBACK = {
     facebookUrl: '', instagramUrl: '', twitterUrl: '', youtubeUrl: ''
   },
   slides: [
-    { id: 1, captionEn: 'Young athletes in action on the track', captionHi: 'ट्रैक पर एक्शन में युवा खिलाड़ी', cls: 'hero-1' },
-    { id: 2, captionEn: 'On your marks — sprint events', captionHi: 'अपने निशान पर — स्प्रिंट इवेंट', cls: 'hero-2' },
-    { id: 3, captionEn: 'Championship racing at its best', captionHi: 'चैंपियनशिप दौड़ अपने सर्वश्रेष्ठ रूप में', cls: 'hero-3' }
+    { id: 1, captionEn: 'Young athletes in action on the track', captionHi: 'ट्रैक पर एक्शन में युवा खिलाड़ी', cls: 'hero-1', image: 'assets/hero-1.jpg' },
+    { id: 2, captionEn: 'On your marks — sprint events', captionHi: 'अपने निशान पर — स्प्रिंट इवेंट', cls: 'hero-2', image: 'assets/hero-2.jpg' },
+    { id: 3, captionEn: 'Championship racing at its best', captionHi: 'चैंपियनशिप दौड़ अपने सर्वश्रेष्ठ रूप में', cls: 'hero-3', image: 'assets/hero-3.jpg' }
   ],
   committee: [
     { id: 1, name: 'Deepesh T. Tandel', role: 'President', note: '', photo_url: '' },
@@ -164,10 +164,16 @@ function contactForm() {
 /* -------------------------------------------------------------------- pages */
 function pageHome() {
   const s = DATA.settings;
-  const slides = DATA.slides.map((sl, i) =>
-    '<div class="hero-slide ' + (sl.cls || 'hero-' + ((i % 3) + 1)) + (i === heroIdx ? ' active' : '') + '">' +
-    '<div><h2>' + esc(lang === 'hi' ? (sl.captionHi || sl.captionEn) : sl.captionEn) + '</h2>' +
-    '<p>' + esc(s.associationName) + '</p></div></div>').join('');
+  const slides = DATA.slides.map((sl, i) => {
+    // Photo for this slide: backend image_url wins, else built-in image,
+    // else the matching hero photo by position. If the image fails to load
+    // it removes itself and the gradient background + caption still show.
+    const img = sl.image_url || sl.image || ('assets/hero-' + ((i % 3) + 1) + '.jpg');
+    return '<div class="hero-slide ' + (sl.cls || 'hero-' + ((i % 3) + 1)) + (i === heroIdx ? ' active' : '') + '">' +
+    '<img class="hero-img" src="' + esc(img) + '" alt="" onerror="this.remove()">' +
+    '<div class="hero-caption"><h2>' + esc(lang === 'hi' ? (sl.captionHi || sl.captionEn) : sl.captionEn) + '</h2>' +
+    '<p>' + esc(s.associationName) + '</p></div></div>';
+  }).join('');
   return '<section class="hero">' + slides +
     '<div class="hero-dots">' + DATA.slides.map((_, i) =>
       '<button type="button" data-hero="' + i + '" class="' + (i === heroIdx ? 'on' : '') + '" aria-label="Slide ' + (i + 1) + '"></button>').join('') + '</div></section>' +
