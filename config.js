@@ -8,4 +8,4 @@
 // when the backend runs on the same host, and the page still shows its
 // built-in content if the backend is not reachable yet.
 // ---------------------------------------------------------------------------
-window.AA_API_BASE = '';
+window.AA_API_BASE = 'https://dadraathleticsbackend.dadraathletics.workers.dev';
