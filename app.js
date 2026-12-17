@@ -426,6 +426,18 @@ function pdfViewLink(url) {
   if (!url) return '';
   return '<a class="pdf-view" href="' + esc(pdfHref(url)) + '" target="_blank" rel="noopener">View</a>';
 }
+/* S NO | PARTICULARS | DOWNLOAD LINK table (Elections/Documents/Circulars).
+   rows: [{name, sub, file_url}] — sub is small text under the name. */
+function pdfTable(rows) {
+  return '<div class="pdf-table-wrap"><table class="pdf-table">' +
+    '<thead><tr><th class="pdf-sno">S NO</th><th>PARTICULARS</th><th class="pdf-dl">DOWNLOAD LINK</th></tr></thead>' +
+    '<tbody>' + rows.map((r, i) =>
+      '<tr><td class="pdf-sno">' + (i + 1) + '</td>' +
+      '<td class="pdf-name">' + esc(r.name) +
+      (r.sub ? '<div class="pdf-sub">' + esc(r.sub) + '</div>' : '') + '</td>' +
+      '<td class="pdf-dl">' + pdfViewLink(r.file_url) + '</td></tr>'
+    ).join('') + '</tbody></table></div>';
+}
 
 /* ---------------------------------------------------------------- components */
 function committeeCards(list) {
@@ -537,20 +549,19 @@ function pagePresident() {
 function pageElections() {
   const s = DATA.settings;
   return '<h2>' + t(s.headingElectionsEn, s.headingElectionsHi) + '</h2>' +
-    '<div class="pdf-list">' + DATA.elections.map((e) => {
-      const title = lang === 'hi' ? (e.title_hi || e.titleHi || e.title_en || e.titleEn) : (e.title_en || e.titleEn);
-      const body = lang === 'hi' ? (e.body_hi || e.bodyHi || e.body_en || e.bodyEn) : (e.body_en || e.bodyEn);
-      return '<div class="pdf-row"><div class="pdf-row-main"><h3>' + esc(title) + '</h3>' +
-        (body ? '<p>' + esc(body) + '</p>' : '') + '</div>' + pdfViewLink(e.file_url) + '</div>';
-    }).join('') + '</div>';
+    pdfTable(DATA.elections.map((e) => ({
+      name: lang === 'hi' ? (e.title_hi || e.titleHi || e.title_en || e.titleEn) : (e.title_en || e.titleEn),
+      sub: lang === 'hi' ? (e.body_hi || e.bodyHi || e.body_en || e.bodyEn) : (e.body_en || e.bodyEn),
+      file_url: e.file_url
+    })));
 }
 function docList(list, emptyMsg) {
   if (!list || !list.length) return '<p class="empty">' + emptyMsg + '</p>';
-  return '<div class="pdf-list">' + list.map((d) =>
-    '<div class="pdf-row"><div class="pdf-row-main"><h3>' + esc(d.title) + '</h3>' +
-    (d.date ? '<div class="date">' + esc(d.date) + '</div>' : '') +
-    (d.body ? '<p>' + esc(d.body) + '</p>' : '') + '</div>' + pdfViewLink(d.file_url) + '</div>'
-  ).join('') + '</div>';
+  return pdfTable(list.map((d) => ({
+    name: d.title,
+    sub: [d.date, d.body].filter(Boolean).join(' — '),
+    file_url: d.file_url
+  })));
 }
 function pageDocuments() {
   const s = DATA.settings;
