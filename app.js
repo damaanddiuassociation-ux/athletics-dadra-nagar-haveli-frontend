@@ -426,17 +426,16 @@ function pdfViewLink(url) {
   if (!url) return '';
   return '<a class="pdf-view" href="' + esc(pdfHref(url)) + '" target="_blank" rel="noopener">View</a>';
 }
-/* S NO | PARTICULARS | DOWNLOAD LINK table (Elections/Documents/Circulars).
+/* Attractive boxes for Elections/Documents/Circulars: serial number badge,
+   entry name, blue "View" on the right opening the PDF.
    rows: [{name, sub, file_url}] — sub is small text under the name. */
-function pdfTable(rows) {
-  return '<div class="pdf-table-wrap"><table class="pdf-table">' +
-    '<thead><tr><th class="pdf-sno">S NO</th><th>PARTICULARS</th><th class="pdf-dl">DOWNLOAD LINK</th></tr></thead>' +
-    '<tbody>' + rows.map((r, i) =>
-      '<tr><td class="pdf-sno">' + (i + 1) + '</td>' +
-      '<td class="pdf-name">' + esc(r.name) +
-      (r.sub ? '<div class="pdf-sub">' + esc(r.sub) + '</div>' : '') + '</td>' +
-      '<td class="pdf-dl">' + pdfViewLink(r.file_url) + '</td></tr>'
-    ).join('') + '</tbody></table></div>';
+function pdfBoxes(rows) {
+  return '<div class="pdf-boxes">' + rows.map((r, i) =>
+    '<div class="pdf-box"><div class="pdf-num">' + (i + 1) + '</div>' +
+    '<div class="pdf-main"><div class="pdf-name">' + esc(r.name) + '</div>' +
+    (r.sub ? '<div class="pdf-sub">' + esc(r.sub) + '</div>' : '') + '</div>' +
+    pdfViewLink(r.file_url) + '</div>'
+  ).join('') + '</div>';
 }
 
 /* ---------------------------------------------------------------- components */
@@ -549,7 +548,7 @@ function pagePresident() {
 function pageElections() {
   const s = DATA.settings;
   return '<h2>' + t(s.headingElectionsEn, s.headingElectionsHi) + '</h2>' +
-    pdfTable(DATA.elections.map((e) => ({
+    pdfBoxes(DATA.elections.map((e) => ({
       name: lang === 'hi' ? (e.title_hi || e.titleHi || e.title_en || e.titleEn) : (e.title_en || e.titleEn),
       sub: lang === 'hi' ? (e.body_hi || e.bodyHi || e.body_en || e.bodyEn) : (e.body_en || e.bodyEn),
       file_url: e.file_url
@@ -557,7 +556,7 @@ function pageElections() {
 }
 function docList(list, emptyMsg) {
   if (!list || !list.length) return '<p class="empty">' + emptyMsg + '</p>';
-  return pdfTable(list.map((d) => ({
+  return pdfBoxes(list.map((d) => ({
     name: d.title,
     sub: [d.date, d.body].filter(Boolean).join(' — '),
     file_url: d.file_url
