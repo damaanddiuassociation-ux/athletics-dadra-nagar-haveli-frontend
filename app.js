@@ -413,6 +413,20 @@ async function loadLive() {
   } catch (e) { /* backend unreachable — built-in content stays */ }
 }
 
+/* PDF link helpers: a Google Drive file link opens in Drive's viewer;
+   uploaded PDFs (data URLs) and other links open as-is, in a new tab. */
+function pdfHref(url) {
+  const u = String(url || '').trim();
+  const m = u.match(/drive\.google\.com\/file\/d\/([\w-]+)/) ||
+            u.match(/drive\.google\.com\/open\?[^#]*\bid=([\w-]+)/) ||
+            u.match(/drive\.google\.com\/uc\?[^#]*\bid=([\w-]+)/);
+  return m ? 'https://drive.google.com/file/d/' + m[1] + '/view' : u;
+}
+function pdfViewLink(url) {
+  if (!url) return '';
+  return '<a class="pdf-view" href="' + esc(pdfHref(url)) + '" target="_blank" rel="noopener">View</a>';
+}
+
 /* ---------------------------------------------------------------- components */
 function committeeCards(list) {
   const s = DATA.settings;
@@ -523,14 +537,20 @@ function pagePresident() {
 function pageElections() {
   const s = DATA.settings;
   return '<h2>' + t(s.headingElectionsEn, s.headingElectionsHi) + '</h2>' +
-    '<div class="cards">' + DATA.elections.map((e) => '<div class="card"><h3>' + esc(lang === 'hi' ? (e.titleHi || e.titleEn) : e.titleEn) + '</h3><p>' + esc(lang === 'hi' ? (e.bodyHi || e.bodyEn) : e.bodyEn) + '</p></div>').join('') + '</div>';
+    '<div class="pdf-list">' + DATA.elections.map((e) => {
+      const title = lang === 'hi' ? (e.title_hi || e.titleHi || e.title_en || e.titleEn) : (e.title_en || e.titleEn);
+      const body = lang === 'hi' ? (e.body_hi || e.bodyHi || e.body_en || e.bodyEn) : (e.body_en || e.bodyEn);
+      return '<div class="pdf-row"><div class="pdf-row-main"><h3>' + esc(title) + '</h3>' +
+        (body ? '<p>' + esc(body) + '</p>' : '') + '</div>' + pdfViewLink(e.file_url) + '</div>';
+    }).join('') + '</div>';
 }
 function docList(list, emptyMsg) {
   if (!list || !list.length) return '<p class="empty">' + emptyMsg + '</p>';
-  return '<div class="cards">' + list.map((d) => '<div class="card"><h3>' + esc(d.title) + '</h3>' +
+  return '<div class="pdf-list">' + list.map((d) =>
+    '<div class="pdf-row"><div class="pdf-row-main"><h3>' + esc(d.title) + '</h3>' +
     (d.date ? '<div class="date">' + esc(d.date) + '</div>' : '') +
-    (d.file_url ? '<p><a href="' + esc(d.file_url) + '" target="_blank" rel="noopener">' + t(s.btnDownloadPdfEn, s.btnDownloadPdfHi) + '</a></p>' : '') +
-    (d.body ? '<p>' + esc(d.body) + '</p>' : '') + '</div>').join('') + '</div>';
+    (d.body ? '<p>' + esc(d.body) + '</p>' : '') + '</div>' + pdfViewLink(d.file_url) + '</div>'
+  ).join('') + '</div>';
 }
 function pageDocuments() {
   const s = DATA.settings;

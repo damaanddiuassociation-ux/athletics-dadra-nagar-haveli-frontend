@@ -67,6 +67,14 @@ a { color: var(--blue); }
 .card .tag { display: inline-block; background: var(--orange); color: #fff; font-size: 11px; font-weight: bold; border-radius: 4px; padding: 2px 7px; margin-bottom: 6px; }
 .card p { margin: 4px 0; color: #444; font-size: 14px; }
 .card .date { color: var(--muted); font-size: 13px; }
+.pdf-list { display: grid; gap: 10px; }
+.pdf-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; box-shadow: 0 2px 6px rgba(0,0,0,.07); }
+.pdf-row-main { min-width: 0; }
+.pdf-row-main h3 { margin: 0 0 4px; font-size: 16px; }
+.pdf-row-main p { margin: 4px 0; color: #444; font-size: 14px; }
+.pdf-row-main .date { color: var(--muted); font-size: 13px; }
+.pdf-view { color: #0b57d0; font-weight: 700; font-size: 16px; text-decoration: none; white-space: nowrap; padding: 10px 8px; margin: -6px -4px 0 0; }
+.pdf-view:active { text-decoration: underline; }
 
 /* committee / athlete photo-box cards — small, trendy, phone-friendly */
 .photo-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
